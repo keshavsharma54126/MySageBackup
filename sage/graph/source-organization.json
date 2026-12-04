@@ -1,0 +1,46 @@
+{
+	"version": 1,
+	"folders": [
+		{
+			"id": "folder_24a0baeb-840a-4b41-a320-81e14adccf08",
+			"createdAt": "2026-11-22T20:15:35.289Z",
+			"name": "Computer Science",
+			"parentId": null
+		},
+		{
+			"id": "folder_155d3cd9-57b6-4720-9006-2614d1fcba3b",
+			"createdAt": "2026-11-22T21:48:42.878Z",
+			"name": "Mathematics",
+			"parentId": null
+		},
+		{
+			"id": "folder_73a09b8c-69d9-49f2-a7d1-b1952f943b62",
+			"createdAt": "2026-11-22T21:49:15.295Z",
+			"name": "Low Level",
+			"parentId": "folder_24a0baeb-840a-4b41-a320-81e14adccf08"
+		},
+		{
+			"id": "folder_fd6558b8-2b3a-4cc7-8877-548f6c938b6f",
+			"createdAt": "2026-11-22T21:49:43.539Z",
+			"name": "Go",
+			"parentId": "folder_24a0baeb-840a-4b41-a320-81e14adccf08"
+		},
+		{
+			"id": "folder_f8067724-7881-4c36-8878-5e4df78f7415",
+			"createdAt": "2026-11-28T19:42:08.632Z",
+			"name": "Electronics",
+			"parentId": null
+		}
+	],
+	"placements": {
+		"chat_mwiatkif_56b5da88": {
+			"folderId": "folder_fd6558b8-2b3a-4cc7-8877-548f6c938b6f"
+		},
+		"chat_mvnybumi_fa4883db": {
+			"folderId": "folder_73a09b8c-69d9-49f2-a7d1-b1952f943b62"
+		},
+		"chat_mx0u2hk2_55bfb49a": {
+			"folderId": "folder_f8067724-7881-4c36-8878-5e4df78f7415"
+		}
+	}
+}
