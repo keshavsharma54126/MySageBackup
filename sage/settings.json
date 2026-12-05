@@ -1,8 +1,8 @@
 {
   "strong": {
     "provider": "openrouter",
-    "model": "anthropic/claude-opus-5.5",
-    "thinking": "max"
+    "model": "google/gemini-4-neon",
+    "thinking": "medium"
   },
   "cheap": {
     "provider": "openrouter",
@@ -43,7 +43,7 @@
     "teacher/method": false
   },
   "claude_code": true,
-  "antigravity_cli": false,
+  "antigravity_cli": true,
   "dictation_language": "en",
   "dictation_engine": "auto",
   "daily_review": true,
