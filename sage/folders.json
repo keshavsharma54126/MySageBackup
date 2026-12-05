@@ -39,6 +39,9 @@
     }
   ],
   "placements": {
+    "16n6g0fswtumf4vj": {
+      "folderId": "fud10q6zijdx7jl0f"
+    },
     "chatmvnybumifa4883db": {
       "folderId": "folder_73a09b8c-69d9-49f2-a7d1-b1952f943b62"
     },
@@ -51,6 +54,7 @@
   },
   "collapsed": [
     "folder_24a0baeb-840a-4b41-a320-81e14adccf08",
-    "folder_f8067724-7881-4c36-8878-5e4df78f7415"
+    "folder_f8067724-7881-4c36-8878-5e4df78f7415",
+    "fud10q6zijdx7jl0f"
   ]
 }

@@ -43,3 +43,10 @@
 {"id":"arg_156264dd60c0","premises":["n_595fbfc6917c","n_f6d5ea5cee41"],"conclusion":"n_2112e70c7d3e","createdAt":"2026-11-28T20:57:47.385Z","provenance":[{"chatId":"chatmx0u2hk255bfb49a","messageId":""}]}
 {"id":"arg_29df532c8a8e","premises":["n_f312769d62d6","n_915ba54751bb"],"conclusion":"n_f153dd02d2c8","createdAt":"2026-11-28T20:57:47.385Z","provenance":[{"chatId":"chatmx0u2hk255bfb49a","messageId":""}]}
 {"id":"arg_952a4d9b00e6","premises":["n_443c96c4ff7c","n_62b001feab5e"],"conclusion":"n_02d3aac45826","createdAt":"2026-11-28T20:57:47.385Z","provenance":[{"chatId":"chatmx0u2hk255bfb49a","messageId":""}]}
+{"id":"arg_f82001f004c8","premises":["n_23ffd3c4e47c","n_a241c46000b6"],"conclusion":"n_783ecdd2be1d","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
+{"id":"arg_b7dbed74c9f8","premises":["n_23ffd3c4e47c","n_a241c46000b6","n_ac20333fdf7d"],"conclusion":"n_fce05dfab371","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
+{"id":"arg_a43b67885b21","premises":["n_f1011b9984a5"],"conclusion":"n_aee8066d7a8d","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
+{"id":"arg_65c7e454c3c3","premises":["n_aee8066d7a8d"],"conclusion":"n_683e7330952d","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
+{"id":"arg_a5ac649ad01c","premises":["n_683e7330952d","n_42136b3ccd1e"],"conclusion":"n_55373997ebf9","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
+{"id":"arg_77ef3035bfce","premises":["n_898b86f04f2f","n_ccfb31d5f8ce"],"conclusion":"n_2bb3a8f2188c","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
+{"id":"arg_9061bc971485","premises":["n_19e3c8245269","n_1da5bfc96dcd","n_a96ff62eae68"],"conclusion":"n_5506baa3e60b","createdAt":"2026-12-05T22:28:50.000Z","provenance":[{"chatId":"chatmvnybumifa4883db","messageId":""}]}
