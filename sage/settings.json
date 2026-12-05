@@ -1,7 +1,7 @@
 {
   "strong": {
     "provider": "openrouter",
-    "model": "google/gemini-4-neon",
+    "model": "anthropic/claude-opus-5.5",
     "thinking": "medium"
   },
   "cheap": {
