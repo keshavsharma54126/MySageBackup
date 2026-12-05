@@ -43,6 +43,7 @@
     "teacher/method": false
   },
   "claude_code": true,
+  "antigravity_cli": false,
   "dictation_language": "en",
   "dictation_engine": "auto",
   "daily_review": true,
@@ -76,6 +77,6 @@
   "reminder_max": 5,
   "reminder_sessions": true,
   "reminder_reviews": true,
-  "daily_goal": 20,
+  "daily_goal": 45,
   "design": 1
 }
