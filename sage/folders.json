@@ -30,6 +30,12 @@
       "name": "Electronics",
       "parentId": null,
       "createdAt": "2026-11-28T19:42:08.632Z"
+    },
+    {
+      "id": "fud10q6zijdx7jl0f",
+      "name": "Daily Reviews",
+      "parentId": null,
+      "createdAt": "1796506944"
     }
   ],
   "placements": {
@@ -43,5 +49,8 @@
       "folderId": "folder_f8067724-7881-4c36-8878-5e4df78f7415"
     }
   },
-  "collapsed": []
+  "collapsed": [
+    "folder_24a0baeb-840a-4b41-a320-81e14adccf08",
+    "folder_f8067724-7881-4c36-8878-5e4df78f7415"
+  ]
 }
