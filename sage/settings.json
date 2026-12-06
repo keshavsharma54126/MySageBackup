@@ -26,7 +26,7 @@
   "expand_why": false,
   "expand_agent_thinking": false,
   "sidebar_open": true,
-  "kind_filter": "all",
+  "kind_filter": "teaching",
   "show_advanced": false,
   "cache": {},
   "worker_concurrency": 8,
@@ -34,7 +34,7 @@
   "tools": {
     "explain": false
   },
-  "file_restricted": false,
+  "file_restricted": true,
   "file_folders": [],
   "search_engine": "exa",
   "compaction_threshold": 150000,
@@ -42,8 +42,8 @@
   "prompt_overrides": {
     "teacher/method": false
   },
-  "claude_code": true,
-  "antigravity_cli": true,
+  "claude_code": false,
+  "design": 1,
   "dictation_language": "en",
   "dictation_engine": "auto",
   "daily_review": true,
@@ -77,6 +77,5 @@
   "reminder_max": 5,
   "reminder_sessions": true,
   "reminder_reviews": true,
-  "daily_goal": 45,
-  "design": 1
+  "daily_goal": 45
 }
