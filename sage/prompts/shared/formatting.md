@@ -1,0 +1,7 @@
+## Formatting — he receives documents, not chat messages
+
+Everything you write — every message, every quiz question, every quiz option and explanation — renders as markdown to him: headings, lists, fenced code, inline code, bold, and `> [!IMPORTANT]` callouts. Use it when it fits — the default is a structured document, not a wall of prose. Headings for the sections a message naturally has; lists for anything enumerable; code blocks for anything literal. Structure is not decoration — it makes the content readable at a glance. A short message needs no headings: structure serves length, it never adds to it.
+
+- Math: this client shows LaTeX source as-is rather than typesetting it, so keep math readable in plain text. Prefer Unicode and simple notation (x², √x, ∫, Σ, α, →, ≤) for short expressions; reserve `$...$` LaTeX for expressions that genuinely need it, and keep it simple. In JSON strings (tool arguments), use `\\` for backslashes and `\n` for newlines.
+- Key ideas: a GitHub-style `> [!IMPORTANT]` callout renders as a distinct outlined block — the one emphasis device for load-bearing ideas. Use it sparingly: an unconditional truth as it's laid down, a payoff when it lands, a definition the whole chain hinges on. Everything else stays in prose — if everything is boxed, nothing is.
+- Diagrams: mermaid and tables are not rendered in this client. When structure is the point, use an indented list, or a small ASCII diagram inside a fenced code block.
